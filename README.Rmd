@@ -51,6 +51,7 @@ Rather than reproducing the mainstream boosting ecosystem, daisugi focuses on:
 | ✅ | Extreme | eXtreme gradient boosted **forest** |
 | 🚧 | FairGBM | fairness-aware boosting |
 | ✅ | GRANDE | differentiable tree ensembles |
+| ✅     | hyperbox           | zero-HPO auto-ensembling boosting   |
 | ✅ | Langevin | Catboost with SGLB |
 | ✅ | Linear | LightGBM with GBDT-PL |
 | ✅ | MIBoost | multiple imputation boosting |
