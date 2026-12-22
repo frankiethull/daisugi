@@ -2,6 +2,7 @@
 <url><loc>https://frankiethull.github.io/daisugi/404.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/LICENSE-text.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/LICENSE.html</loc></url>
+<url><loc>https://frankiethull.github.io/daisugi/articles/auto-tuning.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/articles/daisugi.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/articles/gaiden.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/articles/glossary.html</loc></url>
@@ -23,6 +24,7 @@
 <url><loc>https://frankiethull.github.io/daisugi/reference/grow_extreme_trees.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/reference/grow_fair_trees.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/reference/grow_grande_trees.html</loc></url>
+<url><loc>https://frankiethull.github.io/daisugi/reference/grow_hyperbox_trees.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/reference/grow_kernel_trees.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/reference/grow_langevin_trees.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/reference/grow_linear_trees.html</loc></url>
@@ -40,6 +42,7 @@
 <url><loc>https://frankiethull.github.io/daisugi/reference/harvest_extreme_trees.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/reference/harvest_fair_trees.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/reference/harvest_grande_trees.html</loc></url>
+<url><loc>https://frankiethull.github.io/daisugi/reference/harvest_hyperbox_trees.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/reference/harvest_kernel_trees.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/reference/harvest_langevin_trees.html</loc></url>
 <url><loc>https://frankiethull.github.io/daisugi/reference/harvest_linear_trees.html</loc></url>

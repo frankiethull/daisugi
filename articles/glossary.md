@@ -40,6 +40,7 @@ daisugi as well as a set of haikus for TL/DR referencing.
 | Evolutionary Trees | ✅             | ✅         |
 | NGBoost            | ✅             | ✅         |
 | NRGBoost           | ✅             | ✅         |
+| hyperbox           | ✅             | ✅         |
 | Perpetual          | ✅             | ✅         |
 | SnapBoost          | ✅             | ✅         |
 | WildWood           | ✅             | ✅         |

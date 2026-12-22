@@ -18,6 +18,8 @@
   : Grow Fair Trees
 - [`grow_grande_trees()`](https://frankiethull.github.io/daisugi/reference/grow_grande_trees.md)
   : Grow GRANDE Trees
+- [`grow_hyperbox_trees()`](https://frankiethull.github.io/daisugi/reference/grow_hyperbox_trees.md)
+  : Grow hyperbox Trees
 - [`grow_kernel_trees()`](https://frankiethull.github.io/daisugi/reference/grow_kernel_trees.md)
   : Grow kernel-Based Generative Trees
 - [`grow_langevin_trees()`](https://frankiethull.github.io/daisugi/reference/grow_langevin_trees.md)
@@ -52,6 +54,8 @@
   : Harvest Fair Trees
 - [`harvest_grande_trees()`](https://frankiethull.github.io/daisugi/reference/harvest_grande_trees.md)
   : Harvest GRANDE Trees
+- [`harvest_hyperbox_trees()`](https://frankiethull.github.io/daisugi/reference/harvest_hyperbox_trees.md)
+  : Harvest hyperbox Trees
 - [`harvest_kernel_trees()`](https://frankiethull.github.io/daisugi/reference/harvest_kernel_trees.md)
   : Harvest kernel-Based Generative Trees
 - [`harvest_langevin_trees()`](https://frankiethull.github.io/daisugi/reference/harvest_langevin_trees.md)
