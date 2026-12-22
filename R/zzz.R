@@ -52,7 +52,16 @@
 
   # imodels ------- (FIGS, SkopeRules, TAO)
   # https://github.com/csinva/imodels
-  reticulate::py_require("imodels")
+  # imodels 3.0.4 declares no version caps and breaks on current
+  # releases: it imports six without declaring it, and passes the
+  # removed penalty kwarg to LogisticRegression (scikit-learn >= 1.8).
+  # mlxtend >= 0.25 requires scikit-learn >= 1.8, so cap it too.
+  reticulate::py_require(c(
+    "imodels",
+    "six",
+    "scikit-learn<1.8",
+    "mlxtend<0.25"
+  ))
   .pkg_env$imodels <- reticulate::import(
     "imodels",
     delay_load = TRUE
