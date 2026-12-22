@@ -1,3 +1,11 @@
+# daisugi (development)
+
+* add **hyperbox** (`grow_hyperbox_trees` / `harvest_hyperbox_trees`) via
+  the `hyperbox-gbdt` Python package: pure-Rust CPU GBDT with zero-HPO
+  multi-chain auto-ensembling (`mode = "fast" | "standard" | "best"`,
+  standard default), native categoricals and missing values, out-of-fold
+  predictions stored on the fitted object (#25)
+
 # daisugi 0.0.10
 
 * add **MIBoost** (`grow_miboost_trees` / `harvest_miboost_trees`) via the

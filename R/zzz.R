@@ -16,6 +16,7 @@
 .pkg_env$snapml <- NULL
 .pkg_env$wildwood <- NULL
 .pkg_env$ydf <- NULL
+.pkg_env$hyperbox <- NULL
 
 .onLoad <- function(...) {
   # Pin Python to 3.11: snapml has no cp313 wheels (only cp39-cp312)
@@ -148,6 +149,14 @@
   reticulate::py_require("cyc-gbm")
   .pkg_env$cycgbm <- reticulate::import(
     "cyc_gbm",
+    delay_load = TRUE
+  )
+
+  # hyperbox ------- (pure-Rust GBDT, zero-HPO auto-ensembling)
+  # https://github.com/wakamex/hyperbox
+  reticulate::py_require("hyperbox-gbdt")
+  .pkg_env$hyperbox <- reticulate::import(
+    "hyperbox_gbdt",
     delay_load = TRUE
   )
 

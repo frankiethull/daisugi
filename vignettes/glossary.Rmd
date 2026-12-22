@@ -89,6 +89,12 @@ ngboost <- c(
   "not a point, but cloud <br> the natural curve of space <br> to show all outcomes"
 )
 
+hyperbox <- c(
+  "https://github.com/wakamex/hyperbox",
+  "hyperbox",
+  "no search, just presets <br> chains stacked out-of-fold <br> rust does the tuning"
+)
+
 perpetual <- c(
   "https://perpetual-ml.github.io/perpetual/",
   "perpetual",
@@ -122,6 +128,7 @@ df <- rbind(
   evtree = evtree,
   nrgboost = nrgboost,
   ngboost = ngboost,
+  hyperbox = hyperbox,
   perpetual = perpetual,
   snapboost = snap,
   wildwood = wild,
@@ -154,6 +161,7 @@ knitr::kable(
 | Evolutionary Trees | ✅ | ✅ |
 | NGBoost | ✅ | ✅ |
 | NRGBoost | ✅ | ✅ |
+| hyperbox | ✅ | ✅ |
 | Perpetual | ✅ | ✅ |
 | SnapBoost | ✅ | ✅ |
 | WildWood | ✅ | ✅ |

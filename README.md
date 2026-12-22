@@ -62,6 +62,7 @@ included* but modified to use `daisugi` defaults.
 | ✅     | Extreme            | eXtreme gradient boosted **forest** |
 | 🚧     | FairGBM            | fairness-aware boosting             |
 | ✅     | GRANDE             | differentiable tree ensembles       |
+| ✅     | hyperbox           | zero-HPO auto-ensembling boosting   |
 | ✅     | Langevin           | Catboost with SGLB                  |
 | ✅     | Linear             | LightGBM with GBDT-PL               |
 | ✅     | MIBoost            | multiple imputation boosting        |
