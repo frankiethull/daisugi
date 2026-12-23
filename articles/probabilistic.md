@@ -96,7 +96,7 @@ energy_trees <- grow_energy_trees(
 )
 
 harvest_energy_trees(energy_trees, x_test) |> head()
-#> [1] 1535.437 1534.981 1516.799 1516.799 1517.098 1516.890
+#> [1] 1535.492 1532.082 1489.935 1489.933 1492.113 1490.289
 
 # fun fact: NRG can draw samples: energy_trees$fit$sample(5L)
 ```
@@ -119,7 +119,7 @@ cyc_trees <- grow_cyc_gbm(
 )
 
 harvest_cyc_gbm(cyc_trees, x_test) |> head()
-#> [1] 1191.707 1011.505 1413.095 1547.355 1931.020 1798.653
+#> [1] 1191.704 1011.502 1413.093 1547.352 1931.017 1798.651
 ```
 
 ### Model Agnostic Conformity with {predictset}

@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">daisugi</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.10</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.11</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -43,6 +43,12 @@
       <small>Source: <a href="https://github.com/frankiethull/daisugi/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.0.11" id="daisugi-0011">daisugi 0.0.11<a class="anchor" aria-label="anchor" href="#daisugi-0011"></a></h2>
+<ul><li><p>add <strong>hyperbox</strong> (<code>grow_hyperbox_trees</code> / <code>harvest_hyperbox_trees</code>) via the <code>hyperbox-gbdt</code> Python package: pure-Rust CPU GBDT with zero-HPO multi-chain auto-ensembling (<code>mode = "fast" | "standard" | "best"</code>, standard default), native categoricals and missing values, out-of-fold predictions stored on the fitted object (<a href="https://github.com/frankiethull/daisugi/issues/25" class="external-link">#25</a>, <a href="https://github.com/frankiethull/daisugi/issues/26" class="external-link">#26</a>)</p></li>
+<li><p>add auto-tuning vignette pairing <strong>perpetual</strong> (budget knob) and <strong>hyperbox</strong> (mode presets), with worked examples of both</p></li>
+<li><p>fix <strong>imodels</strong> import in the shared Python environment: require <code>six</code> and cap <code>scikit-learn&lt;1.8</code> / <code>mlxtend&lt;0.25</code> until imodels catches up with current releases (<a href="https://github.com/frankiethull/daisugi/issues/27" class="external-link">#27</a>)</p></li>
+</ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.0.10" id="daisugi-0010">daisugi 0.0.10<a class="anchor" aria-label="anchor" href="#daisugi-0010"></a></h2>
 <ul><li><p>add <strong>MIBoost</strong> (<code>grow_miboost_trees</code> / <code>harvest_miboost_trees</code>) via the <code>booami</code> CRAN package: multiple imputation boosting, pure R</p></li>
