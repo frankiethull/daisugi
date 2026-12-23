@@ -1,10 +1,17 @@
-# daisugi (development)
+# daisugi 0.0.11
 
 * add **hyperbox** (`grow_hyperbox_trees` / `harvest_hyperbox_trees`) via
   the `hyperbox-gbdt` Python package: pure-Rust CPU GBDT with zero-HPO
   multi-chain auto-ensembling (`mode = "fast" | "standard" | "best"`,
   standard default), native categoricals and missing values, out-of-fold
-  predictions stored on the fitted object (#25)
+  predictions stored on the fitted object (#25, #26)
+
+* add auto-tuning vignette pairing **perpetual** (budget knob) and
+  **hyperbox** (mode presets), with worked examples of both
+
+* fix **imodels** import in the shared Python environment: require `six`
+  and cap `scikit-learn<1.8` / `mlxtend<0.25` until imodels catches up
+  with current releases (#27)
 
 # daisugi 0.0.10
 
