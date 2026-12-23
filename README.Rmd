@@ -37,7 +37,7 @@ Rather than reproducing the mainstream boosting ecosystem, daisugi focuses on:
 </table>
 <!-- badges: start --><!-- badges: end -->---
 
-## Included Machines v0.0.10
+## Included Machines v0.0.11
 
 | Status | Algorithm | Focus |
 | --- | --- | --- |

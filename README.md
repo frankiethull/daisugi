@@ -48,7 +48,7 @@ included* but modified to use `daisugi` defaults.
 
 ------------------------------------------------------------------------
 
-## Included Machines v0.0.10
+## Included Machines v0.0.11
 
 | Status | Algorithm          | Focus                               |
 |--------|--------------------|-------------------------------------|
